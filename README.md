@@ -22,8 +22,6 @@ I'm building my skills in data step by step, starting with Data Analysis and gra
 
 🔬 Data applications in Microbiology & Healthcare
 
-🌍 Exploring Geospatial Data & Bioinformatics
-
 🛠️ Tools & Technologies
 
 Excel SQL Power BI Python Git GitHub Jupyter Notebook Google Colab
